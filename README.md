@@ -24,13 +24,6 @@
 * ✅ **ECWoC 2026** — Selected Contributor (Open source development & collaboration)
 * ✅ **Aperture 3.0** — Selected Contributor (Code quality, documentation & feature development)
 
-
-## 🧩 LeetCode Profile
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/nitesh9965?theme=dark\&font=JetBrains%20Mono\&ext=heatmap)](https://leetcode.com/u/nitesh9965)
-
----
-
 ## 📊 GitHub Stats
 
 ![Nitesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nitesh0986\&show_icons=true\&theme=tokyonight)
