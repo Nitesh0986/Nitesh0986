@@ -2,6 +2,9 @@
 
 ###  Second year Computer Science Student | GATE 2027 Aspirant | Open Source Contributor | AI & Frontend Developer 
 
+![Profile Views](https://komarev.com/ghpvc/?username=Nitesh0986&label=Profile%20Views&color=0e75b6&style=flat)
+
+
 
 ## 🚀 About Me
 
@@ -30,11 +33,15 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitesh0986\&layout=compact\&theme=tokyonight)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Nitesh0986&label=Profile%20Views&color=0e75b6&style=flat)
+
+## 🏆 GitHub Achievements
 
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Nitesh0986&theme=onedark&no-frame=true&row=1)
 
+## 🔥 Contribution Streak
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=Nitesh0986&theme=tokyonight)
+
 
 
 
