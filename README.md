@@ -35,10 +35,10 @@
 
 
 ## 🏆 GitHub Achievements
-<img src="https://github-profile-trophy.vercel.app/?username=Nitesh0986&theme=onedark&no-frame=true&row=1" />
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Nitesh0986&theme=darkhub&no-frame=true&margin-w=15)
 
 ## 🔥 Contribution Streak
-<img src="https://streak-stats.demolab.com?user=Nitesh0986&theme=tokyonight" />
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Nitesh0986&theme=tokyonight)
 
 
 
