@@ -30,6 +30,14 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitesh0986\&layout=compact\&theme=tokyonight)
 
+![Profile Views](https://komarev.com/ghpvc/?username=Nitesh0986&label=Profile%20Views&color=0e75b6&style=flat)
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Nitesh0986&theme=onedark&no-frame=true&row=1)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Nitesh0986&theme=tokyonight)
+
+
+
 ## 📫 Connect With Me
 
 * 💼 LinkedIn: [https://www.linkedin.com/in/nitesh-barnwal-0777b4314]
