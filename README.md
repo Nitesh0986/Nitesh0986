@@ -1,6 +1,6 @@
 # Hi, I'm Nitesh Barnwal 👋
 
-###  Second year Computer Science Student | GATE 2027 Aspirant | Open Source Contributor | AI & Frontend Developer 
+###  Second year Computer Science Student |  | Open Source Contributor | AI & Frontend Developer 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Nitesh0986&label=Profile%20Views&color=0e75b6&style=flat)
 
@@ -8,7 +8,6 @@
 
 ## 🚀 About Me
 
-* 🎯 Preparing for GATE 2027 (CS/IT)  with a strong focus on core subjects and problem-solving
 * 💻 Passionate about DSA, C/C++, Python, and Frontend Development
 * 🤖 Building AI-powered projects for placements and real-world impact
 * 🌱 Selected as an Open Source Contributor** in **ECWoC 2026** and **Aperture 3.0  2026**
@@ -57,8 +56,8 @@
 
 ## 🎯 Current Focus
 
-* 📚 Mastering **GATE CS/IT core subjects** (DSA, OS, DBMS, CN, COA)
-* 🧠 Solving **300+ DSA problems** for placement readiness
+* 📚 Mastering GATE CS/IT core subjects(DSA, OS, DBMS, CN, COA)
+* 🧠 Solving 300+ DSA problems for placement readiness
 * 🚀 Contributing to **open source projects** & building scalable AI applications
 
 ---
