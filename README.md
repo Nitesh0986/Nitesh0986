@@ -1,6 +1,6 @@
 # Hi, I'm Nitesh Barnwal 👋
 
-###  Second year Computer Science Student |  | Open Source Contributor | AI & Frontend Developer 
+###  Third year Computer Science Student |  | Open Source Contributor | AI & Frontend Developer 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Nitesh0986&label=Profile%20Views&color=0e75b6&style=flat)
 
